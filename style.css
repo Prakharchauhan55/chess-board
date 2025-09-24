@@ -1,0 +1,31 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chessboard{
+    border: 2px solid black;
+    width: 700px;
+    height: 650px;
+    border-spacing: 0;
+    border-collapse: collapse;
+    display: flex;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+}
+
+.chessboard div{
+    border: 2px solid black;
+    width: 12%;
+    height: 12%;
+    /* box-sizing: border-box; */
+}
+
+.a{
+    background-color: white;
+}
+
+.b{
+    background-color: black;
+}
